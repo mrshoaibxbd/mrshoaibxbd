@@ -1,4 +1,7 @@
-<img src="assets/hero.svg" width="100%" alt="A Linux terminal and desktop image editor overlooking a mountain range">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.png">
+  <img src="assets/hero.svg" width="100%" alt="A programmer in headphones typing at a Linux workstation overlooking a moonlit city">
+</picture>
 
 # Md Shoaib Mahmud
 

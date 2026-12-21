@@ -1,60 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
-  <title>From the shell to the desktop</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <title>Night shift</title>
+  <desc>A programmer wearing headphones writes code by a window. A cat watches from beside the monitor.</desc>
+  <style>
+    @keyframes type { 50% { transform: translateY(-5px) } }
+    @keyframes nod { 50% { transform: rotate(3deg) } }
+    @keyframes write { 0%,8% { transform: scaleX(0) } 70%,100% { transform: scaleX(1) } }
+    @keyframes blink { 0%,94%,100% { opacity:1 } 97% { opacity:0 } }
+    @keyframes steam { to { transform: translateY(-18px); opacity:0 } }
+    @keyframes shimmer { to { opacity:.25 } }
+    @keyframes meteor { 0% { transform:translate(90px,-42px); opacity:0 } 6% {opacity:1} 14%,100% {transform:translate(-120px,56px);opacity:0} }
+    @media (prefers-reduced-motion: no-preference) {
+      .hand { animation:type .42s ease-in-out infinite }
+      .back { animation-delay:-.21s }
+      .head { transform-origin:462px 155px; animation:nod 4s ease-in-out infinite }
+      .line { transform-origin:670px 0; animation:write 4s steps(16) infinite }
+      .eyes { animation:blink 5s infinite }
+      .mist { animation:steam 2.6s ease-out infinite }
+      .stars { animation:shimmer 2s alternate infinite }
+      .meteor { animation:meteor 9s infinite }
+    }
+  </style>
   <defs>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
     <linearGradient id="sky" x2="0" y2="1">
-      <stop stop-color="#0D1117"/>
-      <stop offset=".56" stop-color="#27254b"/>
-      <stop offset="1" stop-color="#A78BFA"/>
+      <stop stop-color="#101537"/><stop offset=".48" stop-color="#504390"/>
+      <stop offset=".78" stop-color="#bf78bb"/><stop offset="1" stop-color="#ffb78c"/>
     </linearGradient>
-    <linearGradient id="dawn" x2=".9" y2=".4">
-      <stop stop-color="#A78BFA"/>
-      <stop offset="1" stop-color="#67E8F9"/>
-    </linearGradient>
-    <clipPath id="frame"><rect width="1200" height="280" rx="20"/></clipPath>
-    <g id="star" fill="#F0F6FC"><path d="M0-5 1-1 5 0 1 1 0 5-1 1-5 0-1-1Z"/></g>
+    <linearGradient id="desk"><stop stop-color="#171931"/><stop offset=".6" stop-color="#495789"/><stop offset="1" stop-color="#191638"/></linearGradient>
+    <linearGradient id="hood"><stop stop-color="#27204e"/><stop offset=".65" stop-color="#6347ab"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#a78bfa" stop-opacity=".6"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <pattern id="lights" width="48" height="42" patternUnits="userSpaceOnUse">
+      <path fill="#a78bfa" d="M4 5h7v4H4zm13 0h7v4h-7zM4 17h7v4H4zM30 30h7v4h-7z"/>
+      <path fill="#ffc79c" d="M30 5h7v4h-7zM17 30h7v4h-7z"/>
+    </pattern>
+    <path id="city" d="M0 173h65v-31h48v49h24v-73h63v95h38v-40h75v15h37v-58h64v67h165v-49h160v50h81v-69h56v42h40v40h40v-67h41v41h55v-79h61v57h47v120H0Z"/>
+    <path id="spark" d="M0-6 1-1 6 0 1 1 0 6-1 1-6 0-1-1Z"/>
+    <pattern id="dust" width="271" height="103" patternUnits="userSpaceOnUse">
+      <path stroke="#c2cfff" stroke-linecap="round" stroke-width="2" d="M36 29h0m49 34h0m55-46h0m65 71h0m30-48h0"/>
+    </pattern>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="280" fill="url(#sky)"/>
-    <g fill="#A7B0BE">
-      <circle cx="48" cy="54" r="1.6"/><circle cx="185" cy="25" r="1"/>
-      <circle cx="480" cy="38" r="1.5"/><circle cx="553" cy="87" r="2"/>
-      <circle cx="674" cy="33" r="1"/><circle cx="721" cy="87" r="1.5"/>
-      <circle cx="1010" cy="23" r="1.5"/><circle cx="1152" cy="97" r="2"/>
-      <circle cx="699" cy="126" r="1"/><circle cx="589" cy="118" r="1.5"/>
+    <!-- Rooftops and moonrise -->
+    <rect width="1200" height="320" fill="url(#sky)"/>
+    <rect width="1200" height="164" fill="url(#dust)"/>
+    <circle cx="959" cy="73" r="106" fill="url(#halo)"/>
+    <circle cx="959" cy="73" r="34" fill="#fff2da"/>
+    <g class="stars" fill="#fff">
+      <use href="#spark" x="135" y="53"/><use href="#spark" x="308" y="87"/>
+      <use href="#spark" x="607" y="46"/><use href="#spark" x="873" y="32"/><use href="#spark" x="1117" y="61"/>
     </g>
-    <use href="#star" x="75" y="111"/><use href="#star" x="560" y="38"/>
-    <use href="#star" x="687" y="80"/><use href="#star" x="1123" y="42"/>
-    <circle cx="620" cy="89" r="32" fill="#F0F6FC"/>
-    <path fill="#6b5ba3" d="M0 135 124 211 374 133 526 192 622 124 752 209 1065 154 1200 112V280H0Z"/>
-    <path fill="#39355e" d="M0 215 328 132 511 206 575 155 688 228 841 131 1200 237V280H0Z"/>
-    <path fill="#1d2139" d="M0 158 310 257 456 168 620 255 790 149 1070 220 1200 158V280H0Z"/>
-    <path fill="#0D1117" d="M0 200 181 232 356 205 590 280 780 225 1000 263 1200 198V280H0Z"/>
-    <!-- Terminal and native window share the same title-bar geometry. -->
-    <g fill="#161B22" stroke="#51576b" stroke-width="1.5">
-      <rect x="108" y="55" width="404" height="170" rx="15"/>
-      <rect x="746" y="38" width="346" height="204" rx="15"/>
+    <path class="meteor" stroke="#f0f6fc" stroke-width="2" d="m323 51 66-31"/>
+    <path fill="#bfabfb" opacity=".35" d="M0 88h72l27 7h93L0 99zm881 6h58l21-6h54l31 9H881zM210 123h80l34-10h74l30 10z"/>
+    <path fill="#594688" d="M0 200v-62h45v44h141v-29h43v-39h28v40h24v45h42v-37h80v48h416v-51h66v31h55v-58h43v38h31v-64h43v61h62v-34h81v150H0Z"/>
+    <path stroke="#29234f" stroke-width="4" d="M170 120V82m-14 37V99m921 8V66m12 41V87M846 130v-25"/>
+    <use href="#city" fill="#262245"/><use href="#city" fill="url(#lights)" opacity=".65"/>
+    <path fill="#10122b" d="M0 0h26v260H0zm207 0h13v260h-13zm650 0h14v260h-14zm319 0h24v260h-24zM0 234h1200v25H0z"/>
+    <!-- Desk, planter and books -->
+    <path fill="url(#desk)" d="M0 250h1200v49H0z"/>
+    <path fill="#0d1024" d="M0 299h1200v21H0z"/>
+    <path stroke="#a78bfa" stroke-width="3" d="M0 298h1200"/>
+    <g fill="#126279">
+      <path d="M103 223Q13 208 28 132q50 8 75 91M106 225q1-84 73-96-4 66-73 96"/>
+      <path fill="#27999d" d="M103 226Q49 135 92 77q44 57 11 149M108 229q29-48 91-43-32 47-91 43"/>
+      <path stroke="#67e8f9" fill="none" stroke-width="2" d="M103 223Q96 169 94 110m11 109 50-65m-56 61-52-57"/>
     </g>
-    <path stroke="#30363D" d="M109 101H511M747 84H1091"/>
-    <g font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#F0F6FC">
-      <text x="310" y="84">Terminal</text><text x="919" y="67">scompress</text>
+    <path fill="#62509a" d="M59 214h90l-12 62H71z"/><path fill="#a78bfa" d="M57 211h94v12H57z"/>
+    <path stroke="#171735" stroke-width="16" d="M182 270h133m-120-17h110"/>
+    <path stroke="#a78bfa" stroke-width="7" d="M198 270h112"/><path stroke="#67e8f9" stroke-width="7" d="M214 253h85"/>
+    <!-- Editor -->
+    <path fill="#10132c" d="M697 211h38v49h48v9H651v-9h46Z"/>
+    <rect x="585" y="66" width="260" height="166" rx="12" fill="#0d1117" stroke="#9993d6" stroke-width="4"/>
+    <path stroke="#30364d" stroke-width="2" d="M586 94h257m-209 0v122"/>
+    <circle cx="602" cy="81" r="4" fill="#fb94ac"/><circle cx="616" cy="81" r="4" fill="#ffcb89"/><circle cx="630" cy="81" r="4" fill="#4ade80"/>
+    <text x="716" y="86" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="14" fill="#f0f6fc">main.go</text>
+    <g stroke-width="6" stroke-linecap="round">
+      <path stroke="#474e70" d="M603 111h19m-14 15h14m-14 15h9m-14 15h19m-14 15h12"/>
+      <path stroke="#a78bfa" d="M652 112h28m-28 29h23m-5 15h21m-21 16h17"/>
+      <path stroke="#67e8f9" d="M692 112h24m-29 29h49m-34 15h18m-22 16h32"/>
+      <path stroke="#fbc19e" d="M733 156h50m-41 16h26"/>
+      <path class="line" stroke="#4ade80" d="M670 190h104"/>
+      <path stroke="#a7b0be" d="M652 207h7"/>
     </g>
-    <path fill="none" stroke="#A7B0BE" stroke-width="2" stroke-linecap="round" d="M132 78h14m-7-7v14m336-12 10 10m0-10-10 10M769 56h14m-14 5h14m-14 5h14m272-10 10 10m0-10-10 10"/>
-    <g font-family="'JetBrains Mono',ui-monospace,monospace" font-size="21" fill="#F0F6FC">
-      <text x="135" y="137" fill="#67E8F9">~/Pictures</text>
-      <text x="135" y="176"><tspan fill="#4ADE80">❯ </tspan><tspan fill="#A78BFA">scompress</tspan> photo.png</text>
-      <path fill="#67E8F9" d="M404 157h3v23h-3z"/>
+    <!-- Hands, hoodie and chair -->
+    <path fill="#15162c" stroke="#737eae" stroke-width="2" d="M487 286l22-18h132l12 18Z"/>
+    <path fill="#423479" d="M458 182q37-16 65 55l56 19-9 18-106-12Z"/>
+    <path class="hand back" fill="#cc7d85" d="M565 254q28-12 43-2l22 16h-49l-19-3Z"/>
+    <path fill="url(#hood)" d="M367 320q-4-120 46-153l52-9q40 19 39 74l25 88Z"/>
+    <path class="hand" fill="#ffb49d" d="M530 265q18 1 33-7 15-7 40 14l-3 5-21-6 11 9h-56Z"/>
+    <path fill="url(#hood)" stroke="#322658" stroke-width="3" d="M421 215q10-33 39-11l38 52 44 3v31h-65q-30-8-56-75Z"/>
+    <path fill="none" stroke="#bea6ff" stroke-width="4" d="M459 204l39 52 44 3"/>
+    <path fill="#211c48" d="M349 220q-28-37 14-55l85-8 27 27q-66 6-126 36Z"/>
+    <path fill="#11142d" stroke="#453e75" stroke-width="5" d="M322 325l-34-113q-6-24 17-24h65q24 0 30 27l24 110Z"/>
+    <path stroke="#7061aa" stroke-width="5" d="M314 206h45"/>
+    <!-- Profile and over-ear headphones -->
+    <g class="head">
+      <path fill="#e9958b" d="M424 105l79-25 5 36 12 17-13 4q-1 26-28 21l-8 24-53-24Z"/>
+      <path fill="#ffbda1" d="M475 105l28-17 5 28 12 17-13 4q-3 29-32 17Z"/>
+      <path fill="#10132d" d="M406 153q-34-31-17-65l-15 3 28-25-8-9 36 1q24-24 64 0l24-2-8 15 16 6q-10 21-44 17l-10 30-18 14-12 25Z"/>
+      <path fill="#34305d" d="M397 90q21-40 68-31l-21 6 21 4q-39 0-68 21"/>
+      <path fill="none" stroke="#14162b" stroke-width="4" d="M466 111l46-3-4 17h-20l-5-15"/>
+      <path stroke="#67e8f9" stroke-width="3" d="M490 113h17"/>
+      <path fill="none" stroke="#a78bfa" stroke-width="9" d="M393 117c-13-93 85-89 60 0"/>
+      <rect x="426" y="97" width="44" height="53" rx="20" fill="#171931" stroke="#7261b1" stroke-width="5"/>
+      <circle cx="449" cy="123" r="12" fill="none" stroke="#67e8f9" stroke-width="4"/>
     </g>
-    <!-- A miniature of the wallpaper becomes the image being processed. -->
-    <rect x="767" y="105" width="142" height="116" rx="9" fill="url(#dawn)"/>
-    <circle cx="842" cy="136" r="15" fill="#F0F6FC"/>
-    <path fill="#504886" d="m767 188 36-35 26 21 21-17 59 43v12q0 9-9 9H776q-9 0-9-9Z"/>
-    <path fill="#252942" d="m767 201 44-19 24 15 44-27 30 20v22q0 9-9 9H776q-9 0-9-9Z"/>
-    <g stroke-linecap="round" stroke-width="5">
-      <path stroke="#30363D" d="M936 119h130m-130 33h130"/>
-      <path stroke="#A78BFA" d="M936 119h84"/><path stroke="#67E8F9" d="M936 152h43"/>
-    </g>
-    <g fill="#F0F6FC"><circle cx="1020" cy="119" r="7"/><circle cx="979" cy="152" r="7"/></g>
-    <rect x="932" y="181" width="139" height="40" rx="10" fill="#A78BFA"/>
-    <text x="1002" y="207" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="17" fill="#0D1117">Compress</text>
+    <!-- Coffee and desk companion -->
+    <path class="mist" stroke="#efe6ff" fill="none" stroke-width="3" d="M886 230q12-9 3-17t4-17m10 32q10-6 3-15"/>
+    <path fill="none" stroke="#a78bfa" stroke-width="7" d="M913 244q32-6 9 21h-9"/>
+    <path fill="#a78bfa" d="M866 234h52v32q0 13-13 13h-26q-13 0-13-13Z"/>
+    <path fill="none" stroke="#242043" stroke-width="3" d="m877 246 9 9-9 9m13 0h13"/>
+    <path fill="none" stroke="#111329" stroke-width="18" stroke-linecap="round" d="M1065 271q81 23 72-43t24-45"/>
+    <path fill="#111329" stroke="#7662aa" stroke-width="2" d="M989 277q-17-19 11-62l-10-23 1-42 25 19q12-3 24 0l24-20-1 44-9 20q54 19 44 64Z"/>
+    <path fill="#5c4880" d="M996 160l12 12-11 6zm62 0-12 12 11 6z"/>
+    <path class="eyes" stroke="#67e8f9" stroke-width="5" stroke-linecap="round" d="M1008 193h7m21 0h7"/>
+    <path stroke="#a78bfa" stroke-width="4" d="M1002 221q24 8 50-1"/>
+    <circle cx="1025" cy="228" r="5" fill="#ffc79c"/>
   </g>
 </svg>
