@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="184" viewBox="0 0 680 184">
+  <title>Shoaib’s Linux workspace</title>
+  <style>
+    @keyframes command {from {transform:translateX(0)} to {transform:translateX(160px)}}
+    @keyframes reveal {from {opacity:0} to {opacity:1}}
+    .cover {transform:translateX(160px)}
+    @media (prefers-reduced-motion: no-preference) {
+      .cover {animation:command 1.2s steps(12) both}
+      .output {animation:reveal .35s 1.2s both}
+      .next {animation:reveal .2s 1.8s both}
+      .next .cover {animation-delay:1.9s}
+      .files {animation:reveal .35s 3.2s both}
+    }
+  </style>
+  <rect width="680" height="184" rx="15" fill="#101328"/>
+  <path stroke="#363757" d="M0 37H680"/>
+  <circle cx="23" cy="19" r="5" fill="#f297ab"/><circle cx="41" cy="19" r="5" fill="#ffd49b"/><circle cx="59" cy="19" r="5" fill="#4ade80"/>
+  <g font-family="monospace" fill="#eff3ff" font-size="19">
+    <text x="340" y="25" text-anchor="middle" fill="#aeaacf" font-size="16">shoaib@linux  ~</text>
+    <text x="23" y="65"><tspan fill="#67e8f9">❯ </tspan>cat focus.md</text>
+    <rect class="cover" x="45" y="43" width="180" height="28" fill="#101328"/>
+    <text class="output" x="23" y="94" fill="#c4afff">Linux utilities · Native desktop apps · Automation</text>
+    <g class="next">
+      <text x="23" y="129"><tspan fill="#67e8f9">❯ </tspan>cat apps.txt</text>
+      <rect class="cover" x="45" y="107" width="180" height="28" fill="#101328"/>
+    </g>
+    <text class="files" textLength="632" lengthAdjust="spacingAndGlyphs" x="23" y="159" fill="#8de8ee">scompress · AppSweep · SysMon · Lenovo Power Control · Ubuntu Setup Engine</text>
+  </g>
+</svg>

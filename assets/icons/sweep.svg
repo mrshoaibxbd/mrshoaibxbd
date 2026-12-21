@@ -4,8 +4,18 @@
       <stop stop-color="#393267"/><stop offset="1" stop-color="#101328"/>
     </linearGradient>
   </defs><rect x="1" y="1" width="62" height="62" rx="16" fill="url(#tile)" stroke="#685c98"/>
-  <path stroke="#fbd7a7" stroke-width="6" d="M49 9 30 34"/>
-  <path fill="#b99bff" d="M29 24 43 34 32 56Q16 55 5 42Z"/>
-  <path stroke="#594e98" stroke-width="3" d="m25 41-10 9m16-6-7 10"/>
-  <path fill="#67e8f9" d="m17 7 3 8 8 3-8 3-3 8-3-8-8-3 8-3zm34 31 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
+  <style>
+    @keyframes sweep { 35% {transform:rotate(12deg)} 60% {transform:rotate(-8deg)} }
+    @keyframes dust { 30%,70% {opacity:.08} }
+    @media (prefers-reduced-motion: no-preference) {
+      g { transform-origin:43px 15px; animation:sweep 4s ease-in-out infinite }
+      svg > path {animation:dust 4s infinite}
+    }
+  </style>
+  <g>
+    <path stroke="#fbd7a7" stroke-width="6" d="M49 9 30 34"/>
+    <path fill="#b99bff" d="M29 24 43 34 32 56Q16 55 5 42Z"/>
+    <path stroke="#594e98" stroke-width="3" d="m25 41-10 9m16-6-7 10"/>
+  </g>
+    <path fill="#67e8f9" d="m17 7 3 8 8 3-8 3-3 8-3-8-8-3 8-3zm34 31 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/>
 </svg>

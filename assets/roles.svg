@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="52" viewBox="0 0 560 52">
+  <title>Linux enthusiast, systems programming student and developer of desktop apps and CLI tools</title>
+  <style>
+    .role {opacity:0}
+    .first {opacity:1}
+    .cover {transform:translateX(345px)}
+    @keyframes rotateRole {0%,24.99% {opacity:1} 25%,100% {opacity:0}}
+    @keyframes type {0%,100% {transform:translateX(0)} 38%,82% {transform:translateX(var(--length))}}
+    @keyframes blink {50% {opacity:.25}}
+    @media (prefers-reduced-motion: no-preference) {
+      .role {animation:rotateRole 20s linear infinite; animation-delay:var(--offset)}
+      .cover {animation:type 5s steps(var(--chars)) infinite}
+      .cursor {animation:blink 1s infinite}
+    }
+  </style>
+  <defs>
+    <g id="mask">
+      <rect width="510" height="44" fill="#161931"/>
+      <rect class="cursor" width="3" y="9" height="26" fill="#a78bfa"/>
+    </g>
+  </defs>
+  <rect width="560" height="52" rx="14" fill="#161931"/>
+  <g font-family="monospace" font-size="22" fill="#67e8f9" transform="translate(45 4)">
+    <path d="m-25 14 9 8-9 8" fill="none" stroke="#4ade80" stroke-width="4"/>
+    <g class="role first" style="--offset:0s;--length:224px;--chars:16">
+      <text y="30" textLength="224" lengthAdjust="spacingAndGlyphs">Linux enthusiast</text>
+      <use href="#mask" class="cover"/>
+    </g>
+    <g class="role" style="--offset:-15s;--length:406px;--chars:29">
+      <text y="30" textLength="406" lengthAdjust="spacingAndGlyphs">Desktop application developer</text>
+      <use href="#mask" class="cover"/>
+    </g>
+    <g class="role" style="--offset:-10s;--length:378px;--chars:27">
+      <text y="30" textLength="378" lengthAdjust="spacingAndGlyphs">Command-line tool developer</text>
+      <use href="#mask" class="cover"/>
+    </g>
+    <g class="role" style="--offset:-5s;--length:420px;--chars:30">
+      <text y="30" textLength="420" lengthAdjust="spacingAndGlyphs">Systems programming enthusiast</text>
+      <use href="#mask" class="cover"/>
+    </g>
+  </g>
+</svg>

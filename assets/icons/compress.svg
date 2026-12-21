@@ -4,8 +4,16 @@
       <stop stop-color="#393267"/><stop offset="1" stop-color="#101328"/>
     </linearGradient>
   </defs><rect x="1" y="1" width="62" height="62" rx="16" fill="url(#tile)" stroke="#685c98"/>
-  <rect x="11" y="13" width="42" height="38" rx="6" fill="#bda8ff"/>
-  <circle cx="39" cy="24" r="5" fill="#fff1cd"/>
-  <path fill="#53478b" d="M11 38l13-13 13 13 7-6 9 9v5q0 5-6 5H17q-6 0-6-6Z"/>
-  <path stroke="#67e8f9" stroke-width="4" d="M6 6l12 12M8 18h10V8m40 50L46 46m0 10V46h10"/>
+  <style>
+    @keyframes compress { 45%,60% {transform:scale(.75)} }
+    @media (prefers-reduced-motion: no-preference) {
+      g { transform-origin:32px 32px; animation:compress 4s ease-in-out infinite }
+    }
+  </style>
+  <g>
+    <rect x="11" y="13" width="42" height="38" rx="6" fill="#bda8ff"/>
+    <circle cx="39" cy="24" r="5" fill="#fff1cd"/>
+    <path fill="#53478b" d="M11 38l13-13 13 13 7-6 9 9v5q0 5-6 5H17q-6 0-6-6Z"/>
+    <path stroke="#67e8f9" stroke-width="4" d="M6 6l12 12M8 18h10V8m40 50L46 46m0 10V46h10"/>
+  </g>
 </svg>

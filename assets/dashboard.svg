@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380">
+  <title>GitHub activity and latest releases as of 2026-12-21 UTC</title>
+  <style>
+    @keyframes pulse { 50% { opacity: .35 } }
+    @media (prefers-reduced-motion: no-preference) { circle { animation: pulse 3s infinite } }
+  </style>
+  <rect width="640" height="380" rx="18" fill="#101328"/>
+  <g font-family="system-ui,sans-serif" fill="#f0f6fc" font-size="18">
+    <circle cx="32" cy="29" r="5" fill="#4ade80"/>
+    <text x="47" y="35">GitHub snapshot</text>
+    <text x="614" y="35" text-anchor="end" fill="#c7c8e5">2026-12-21 UTC</text>
+    <g font-size="30" font-weight="bold" fill="#c4adff">
+      <text x="26" y="80">10</text>
+      <text x="223" y="80">4</text>
+      <text x="385" y="80">19</text>
+    </g>
+    <text x="26" y="106">Public repos</text>
+    <text x="223" y="106">Total stars</text>
+    <text x="385" y="106">My commits · 30 days</text>
+    <path d="M26 126H614" stroke="#464369"/>
+    <g fill="#baa6fb" font-weight="bold">
+      <text x="26" y="158">Featured projects</text>
+      <text x="320" y="158">Latest release</text>
+      <text x="614" y="158" text-anchor="end">Published</text>
+    </g>
+    <text x="26" y="198">Lenovo Power Control</text>
+    <text x="320" y="198" fill="#67e8f9">v2.0.2</text>
+    <text x="614" y="198" text-anchor="end" fill="#c7c8e5">2026-12-19</text>
+    <text x="26" y="236">scompress</text>
+    <text x="320" y="236" fill="#67e8f9">v2.5.0</text>
+    <text x="614" y="236" text-anchor="end" fill="#c7c8e5">2026-12-18</text>
+    <text x="26" y="274">AppSweep</text>
+    <text x="320" y="274" fill="#67e8f9">v0.1.0</text>
+    <text x="614" y="274" text-anchor="end" fill="#c7c8e5">2026-08-01</text>
+    <text x="26" y="312">SysMon Linux</text>
+    <text x="320" y="312" fill="#67e8f9">v1.3.3</text>
+    <text x="614" y="312" text-anchor="end" fill="#c7c8e5">2026-04-24</text>
+    <text x="26" y="350">Ubuntu Setup Engine</text>
+    <text x="320" y="350" fill="#67e8f9">v1.0.0</text>
+    <text x="614" y="350" text-anchor="end" fill="#c7c8e5">2026-02-23</text>
+  </g>
+</svg>

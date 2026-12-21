@@ -11,10 +11,14 @@
 </h1>
 
 <p align="center">
-  <code>@mrshoaibxbd</code> · <strong>Software developer</strong> · Linux enthusiast
+  <img src="assets/roles.svg" width="470" alt="Linux enthusiast and developer of native desktop apps and command-line tools">
 </p>
 
-I’m a Computer Science and Engineering student interested in Linux and systems programming. I build native desktop apps and command-line tools for everyday tasks, from compressing photos to managing laptop batteries.
+I’m [@mrshoaibxbd](https://github.com/mrshoaibxbd), a Computer Science and Engineering student and software developer interested in Linux and systems programming. I build native desktop apps and command-line tools for everyday tasks, from compressing photos to managing laptop batteries.
+
+<p align="center">
+  <img src="assets/shell.svg" width="680" alt="An illustrated Linux terminal listing my development interests and the five projects below">
+</p>
 
 ## <img src="assets/icons/projects.svg" width="32" height="32" align="absmiddle" alt=""> Selected projects
 
@@ -78,6 +82,12 @@ Set up a fresh Ubuntu 24.04 LTS desktop. The graphical installer checks what’s
 <img src="assets/icons/tools.svg" width="26" height="26" align="absmiddle" alt=""> **Development environment** — Linux, Git, GitHub, VS Code, Pylint
 
 ## <img src="assets/icons/branch.svg" width="32" height="32" align="absmiddle" alt=""> Open-source activity
+
+<p align="center">
+  <img src="assets/dashboard.svg" width="640" alt="Daily GitHub snapshot with public repository and star totals, my recent commits and the latest releases of the five projects linked above">
+</p>
+
+The 30-day count covers my commits on the default branches of the five featured projects. Repository and star totals cover all my public repositories.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg">
