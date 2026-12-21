@@ -3,7 +3,12 @@
   <img src="assets/night-shift.svg" width="100%" alt="A programmer in headphones typing at a Linux workstation overlooking a moonlit city">
 </picture>
 
-<h1 align="center"><img src="assets/icons/cat.svg" width="48" height="48" align="absmiddle" alt=""> Md Shoaib Mahmud</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/wordmark-still.png">
+    <img src="assets/wordmark.svg" width="620" alt="Md Shoaib Mahmud">
+  </picture>
+</h1>
 
 <p align="center">
   <code>@mrshoaibxbd</code> · <strong>Software developer</strong> · Linux enthusiast
