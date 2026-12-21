@@ -1,14 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="42" viewBox="0 0 1200 42">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="102" viewBox="0 0 1200 102">
+  <title>Back on the rooftops</title>
   <defs>
-    <linearGradient id="trace">
-      <stop stop-color="#A78BFA" stop-opacity="0"/>
-      <stop offset=".42" stop-color="#A78BFA"/>
-      <stop offset=".58" stop-color="#67E8F9"/>
-      <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#101537"/><stop offset="1" stop-color="#8051a2"/>
     </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="102" rx="15"/></clipPath>
+    <pattern id="windows" width="56" height="30" patternUnits="userSpaceOnUse">
+      <path fill="#a78bfa" d="M5 3h7v4H5zm12 0h7v4h-7zM5 15h7v4H5z"/>
+      <path fill="#ffd1a6" d="M31 15h7v4h-7zm12 0h7v4h-7z"/>
+    </pattern>
+    <path id="blocks" d="M0 48h53V28h54v36h65V46h40v26h115V36h58v32h72v12h50v-9h26v31H0Zm728 54V77h60V55h47v14h74V31h37v42h63V46h86v21h38V34h67v68Z"/>
   </defs>
-  <path fill="none" stroke="url(#trace)" stroke-width="2" stroke-linejoin="round"
-        d="M0 26H532L558 14 580 26 606 6 637 26 650 19 664 26H1200"/>
-  <circle cx="532" cy="26" r="3" fill="#A78BFA"/>
-  <circle cx="664" cy="26" r="3" fill="#67E8F9"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="102" fill="url(#sky)"/>
+    <circle cx="798" cy="41" r="22" fill="#fff0d7"/>
+    <path fill="#625399" d="M0 75h136V35h17v40h97V22h41v50h120V51h32v35h64V54h20v28h158V57h41v19h33V47h50v29h64V38h33v43h66V24h29v49h105V43h72v59H0Z"/>
+    <path stroke="#d4d0ff" stroke-width="3" stroke-linecap="round" d="M30 16h0m121 4h0m61 14h0m99-21h0m90 11h0m70 19h0m57-29h0m129 10h0m77 9h0m128-16h0m169 12h0m69-14h0m51 7h0"/>
+    <use href="#blocks" fill="#242044"/><use href="#blocks" fill="url(#windows)" opacity=".7"/>
+    <path fill="#10132b" d="M0 88h515v-8h175v8h510v14H0Z"/>
+    <!-- The desk cat from the banner, looking out over the city. -->
+    <path fill="#10132b" stroke="#a78bfa" stroke-width="1.6" d="M581 80q-2-14 8-25l-6-11V22l11 10h12l11-10v22l-6 11q10 11 8 25"/>
+    <path fill="none" stroke="#10132b" stroke-width="9" stroke-linecap="round" d="M609 75q26 6 29-9t14-12"/>
+    <path stroke="#67e8f9" stroke-width="3" d="M589 55q11 4 22 0"/>
+  </g>
 </svg>
