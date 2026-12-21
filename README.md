@@ -84,9 +84,9 @@ Set up a fresh Ubuntu 24.04 LTS desktop. The graphical installer checks what’s
 ## <img src="assets/icons/mail.svg" width="32" height="32" align="absmiddle" alt=""> Contact
 
 <p align="center">
-  <a href="mailto:shoaibxbd@gmail.com"><strong>shoaibxbd@gmail.com</strong></a>
+  <a href="mailto:me@shoaib.bd"><strong>me@shoaib.bd</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://shoaib.tech"><strong>shoaib.tech</strong></a>
+  <a href="https://shoaib.bd"><strong>shoaib.bd</strong></a>
 </p>
 
 <img src="assets/footer.svg" width="100%" alt="">
