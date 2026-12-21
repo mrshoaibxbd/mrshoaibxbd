@@ -1,182 +1,65 @@
-<div align="center">
+<img src="assets/hero.svg" width="100%" alt="A Linux terminal and desktop image editor overlooking a mountain range">
 
-  <img src="assets/hero.svg" width="100%" alt="Shoaib Mahmud — Developer Profile">
+# Md Shoaib Mahmud
 
-  <h1>Md Shoaib Mahmud</h1>
+I’m a Computer Science and Engineering student and software developer interested in Linux and systems programming. I build native desktop apps and command-line tools for everyday tasks, from compressing photos to managing laptop batteries.
 
-  <p>
-    <strong>Computer Science & Engineering Student</strong>
-    <br>
-    Linux Enthusiast · Systems Developer · Software Engineer
-  </p>
+## Selected projects
 
-  <p>
-    <a href="https://shoaib.tech">
-      <img src="https://img.shields.io/badge/Website-shoaib.tech-8B5CF6?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="Website">
-    </a>
-    <a href="mailto:shoaibxbd@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact%20Me-6366F1?style=flat-square&logo=gmail&logoColor=white" alt="Email">
-    </a>
-    <a href="https://github.com/mrshoaibxbd">
-      <img src="https://img.shields.io/badge/GitHub-mrshoaibxbd-242938?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-    </a>
-  </p>
+### [scompress](https://github.com/mrshoaibxbd/scompress) · Featured
 
-</div>
+Compress images locally on Linux. Use the standalone Go CLI in a script or queue files in the native C and GTK 4 desktop app. Your images stay on your machine.
+
+For example, to convert a PNG to WebP with a 500 KB target, run `scompress photo.png --500 --format webp`.
+
+**[Latest release](https://github.com/mrshoaibxbd/scompress/releases/latest)** · [Desktop preview](https://github.com/mrshoaibxbd/scompress/blob/main/docs/images/desktop-2.5.png) · [Source](https://github.com/mrshoaibxbd/scompress)
 
 ---
-
-## About Me
-
-<img src="assets/workspace.svg" width="100%" alt="Developer workspace">
-
-I'm a Computer Science and Engineering student with a strong interest in Linux, software development, and understanding how computer systems work.
-
-I enjoy exploring the Linux ecosystem, developing useful utilities, building native desktop applications, and automating everyday tasks.
-
-I believe in learning by building, experimenting with ideas, and continuously improving the things I create.
-
-**My interests**
-- Linux and system-level development
-- Native desktop applications
-- Programming and software engineering
-- Command-line tools and automation
-- Open-source software
-
----
-
-## Technologies
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cs,go,python,java,php,html,css&theme=dark" alt="Programming languages">
-</p>
-
-**Tools & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,git,github,vscode,gtk,sqlite,mysql&theme=dark" alt="Development tools">
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/GTK%204-Native%20Desktop%20Development-4A86CF?style=flat-square&logo=gnome&logoColor=white" alt="GTK 4">
-  <img src="https://img.shields.io/badge/Libadwaita-GNOME%20Development-613583?style=flat-square&logo=gnome&logoColor=white" alt="Libadwaita">
-  <img src="https://img.shields.io/badge/SQL-Database%20Queries-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/Scripting-Automation-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Scripting">
-  <img src="https://img.shields.io/badge/Pylint-Code%20Quality-E3B341?style=flat-square&logo=python&logoColor=black" alt="Pylint">
-</p>
-
----
-
-## Selected Projects
-
-A few things I've been working on.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### [scompress](https://github.com/mrshoaibxbd/scompress)
-
-A local-first Linux image compressor featuring a standalone Go command-line engine and a native C + GTK4 desktop application.
-
-<a href="https://github.com/mrshoaibxbd/scompress/releases/latest">
-  <img src="https://img.shields.io/github/v/release/mrshoaibxbd/scompress?style=flat-square&color=8B5CF6&label=Latest%20release" alt="Latest scompress release">
-</a>
-
-    </td>
-    <td width="50%" valign="top">
 
 ### [AppSweep](https://github.com/mrshoaibxbd/appsweep)
 
-A Linux application removal utility for managing APT, Snap, and Flatpak applications safely.
+Review and remove APT, Snap and Flatpak applications on Ubuntu. AppSweep simulates APT removal so you can see which other packages would be affected.
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+`Python` `APT` `Snap` `Flatpak` · [Latest release](https://github.com/mrshoaibxbd/appsweep/releases/latest)
 
 ### [SysMon Linux](https://github.com/mrshoaibxbd/sysmon-linux)
 
-Native Linux system monitoring and performance information.
+Keep an eye on CPU load, memory, disk usage and network speeds in a floating desktop widget. SysMon reads kernel statistics directly from `/proc`.
 
-    </td>
-    <td width="50%" valign="top">
+`C` `GTK 3` · [Latest release](https://github.com/mrshoaibxbd/sysmon-linux/releases/latest)
 
-### [Lenovo Power Control](https://github.com/mrshoaibxbd/lenovo-power-control)
+### [Lenovo Power Control](https://github.com/mrshoaibxbd/lenovo-power-control-linux)
 
-A project focused on Lenovo laptop power management.
+Monitor battery and power-source status through UPower. On compatible Lenovo laptops, switch between the charging modes exposed by the Linux kernel.
 
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+`Python` `UPower` · [Latest release](https://github.com/mrshoaibxbd/lenovo-power-control-linux/releases/latest)
 
 ### [Ubuntu Setup Engine](https://github.com/mrshoaibxbd/ubuntu-setup-engine)
 
-A project focused on Ubuntu system setup and configuration.
+Set up a fresh Ubuntu 24.04 LTS desktop. The graphical installer checks what’s already installed before offering browsers, development tools and media utilities.
 
-    </td>
-  </tr>
-</table>
+`Python` `Tkinter` `APT` · [Latest release](https://github.com/mrshoaibxbd/ubuntu-setup-engine/releases/latest)
 
----
+## Technologies
 
-## GitHub Activity
+- **Systems and desktop** — C, GTK 3, GTK 4, Libadwaita
+- **CLI and automation** — Go, Python, Bash
+- **Additional languages** — C#, Java, PHP
+- **Web** — HTML, CSS
+- **Databases** — SQLite, MySQL, SQL
+- **Development environment** — Linux, Git, GitHub, VS Code, Pylint
 
-<div align="center">
+## Open-source activity
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mrshoaibxbd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg">
+  <img src="profile-3d-contrib/profile-green.svg" width="100%" alt="My GitHub contributions over the past year, with taller columns for more active days">
+</picture>
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrshoaibxbd&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
+[Explore my public repositories](https://github.com/mrshoaibxbd?tab=repositories)
 
-  <br><br>
+## Contact
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mrshoaibxbd&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub activity graph">
+[shoaibxbd@gmail.com](mailto:shoaibxbd@gmail.com) · [shoaib.tech](https://shoaib.tech)
 
-</div>
-
----
-
-## A Little About My Mindset
-
-<div align="center">
-
-  <p>
-    <strong>"Talk is cheap. Show me the code."</strong>
-    <br>
-    <sub>— Linus Torvalds</sub>
-  </p>
-
-  <p>
-    <strong>Code. Learn. Improve. Ship.</strong>
-  </p>
-
-  <p>
-    <strong>Discipline today. Freedom tomorrow.</strong>
-  </p>
-
-</div>
-
----
-
-<div align="center">
-
-  <img src="assets/footer.svg" width="100%" alt="Digital wave footer">
-
-  <p>
-    <strong>Building, learning, and improving one project at a time.</strong>
-  </p>
-
-  <p>
-    <a href="https://shoaib.tech">Website</a>
-    &nbsp;·&nbsp;
-    <a href="mailto:shoaibxbd@gmail.com">Email</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/mrshoaibxbd">GitHub</a>
-  </p>
-
-  <sub>Thanks for visiting my profile.</sub>
-
-</div>
+<img src="assets/footer.svg" width="100%" alt="">

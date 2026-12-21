@@ -1,25 +1,62 @@
 name: GitHub-Profile-3D-Contrib
+
 on:
   schedule:
     - cron: "0 18 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: profile-3d-contrib
+  cancel-in-progress: false
+
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    # This block is the 'Master Key' that authorizes the push
+    timeout-minutes: 10
     permissions:
       contents: write
-    name: generate-github-profile-3d-contrib
     steps:
-      - uses: actions/checkout@v4 # Updated to v4 to fix Node.js warning
-      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Generate contribution graphics
+        uses: yoshi389111/github-profile-3d-contrib@fd54cf20784ed9a86dc7be48bb5eb1f74e92b4f8 # 0.7.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-      - name: Commit & Push
+
+      - name: Validate contribution graphics
+        shell: python
         run: |
-          git config user.name github-actions
-          git config user.email github-actions@github.com
-          git add -A .
-          git commit -m "generated 3d contrib" || echo "No changes to commit"
-          git push
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          directory = Path("profile-3d-contrib")
+          themes = {
+              "gitblock", "green", "green-animate", "night-green",
+              "night-rainbow", "night-view", "season", "season-animate",
+              "south-season", "south-season-animate",
+          }
+          expected = {directory / f"profile-{theme}.svg" for theme in themes}
+          if directory.is_symlink() or set(directory.iterdir()) != expected:
+              raise SystemExit("Missing or unexpected contribution files")
+          for path in sorted(expected):
+              if path.is_symlink() or not path.is_file() or not path.stat().st_size:
+                  raise SystemExit(f"Invalid file: {path}")
+              if ET.parse(path).getroot().tag != "{http://www.w3.org/2000/svg}svg":
+                  raise SystemExit(f"Expected an SVG document: {path}")
+
+      - name: Publish changed graphics
+        shell: bash
+        run: |
+          git add -- profile-3d-contrib/
+          if git diff --cached --quiet -- profile-3d-contrib/; then
+            echo "Contribution graphics are unchanged."
+            exit 0
+          else
+            status=$?
+            if [ "$status" -ne 1 ]; then exit "$status"; fi
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --only -m "chore(profile): refresh contribution graphics" -- profile-3d-contrib/
+          git push origin HEAD:main
