@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380">
-  <title>GitHub activity and latest releases as of 2026-12-24 UTC</title>
+  <title>GitHub activity and latest releases as of 2026-12-25 UTC</title>
   <style>
     @keyframes pulse { 50% { opacity: .35 } }
     @media (prefers-reduced-motion: no-preference) { circle { animation: pulse 3s infinite } }
@@ -8,7 +8,7 @@
   <g font-family="system-ui,sans-serif" fill="#f0f6fc" font-size="18">
     <circle cx="32" cy="29" r="5" fill="#4ade80"/>
     <text x="47" y="35">GitHub snapshot</text>
-    <text x="614" y="35" text-anchor="end" fill="#c7c8e5">2026-12-24 UTC</text>
+    <text x="614" y="35" text-anchor="end" fill="#c7c8e5">2026-12-25 UTC</text>
     <g font-size="30" font-weight="bold" fill="#c4adff">
       <text x="26" y="80">11</text>
       <text x="223" y="80">4</text>
